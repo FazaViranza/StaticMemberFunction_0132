@@ -36,3 +36,14 @@ void mahasiswa::cetak() {
     cout << "Nama = " << nama << endl;
 }
 
+int main() {
+    mahasiswa mhs1;(12345);
+    mahasiswa mhs2("Lia");
+    mahasiswa mhs3(12345, "Lia");
+
+    cout << "Mahasiswa 1:"; mhs1.cetak();
+    cout << "Mahasiswa 2:"; mhs2.cetak();
+    cout << "Mahasiswa 3:"; mhs3.cetak();
+
+    return 0;
+}
