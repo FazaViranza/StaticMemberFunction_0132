@@ -6,3 +6,6 @@ class mahasiswa {
 public:
     mahasiswa(int nim, string nama);
 };
+
+mahasiswa::mahasiswa(int nim, string nama) {
+}
